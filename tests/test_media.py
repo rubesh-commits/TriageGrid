@@ -48,7 +48,7 @@ def test_frame_image_endpoint_serves_bundled_frames_only():
     with TestClient(create_app()) as client:
         ok = client.get("/api/frames/uav-f-0001")
         assert ok.status_code == 200
-        assert ok.headers["content-type"].startswith("image/jpeg")
+        assert ok.headers["content-type"].startswith("image/webp")
         assert len(ok.content) > 10_000
 
         missing_image = client.get("/api/frames/uav-f-0006")

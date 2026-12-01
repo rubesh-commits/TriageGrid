@@ -53,7 +53,8 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
         const coords = feat.geometry.coordinates.map(([lon, lat]) => [lat, lon]);
         const st = feat.properties.status;
         const color = st === "open" ? "#1b5e36" : st === "flooded" ? "#1d5fa7" : "#a61b1b";
-        L.polyline(coords, { color, weight: st === "open" ? 2 : 4 })
+        const dashArray = st === "open" ? undefined : st === "flooded" ? "8 6" : "2 5";
+        L.polyline(coords, { color, weight: st === "open" ? 2 : 4, dashArray })
           .bindPopup(`Road ${feat.properties.id}: ${st}`)
           .addTo(map);
       });
@@ -158,6 +159,40 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
               />
               Detections ({detections.length})
             </label>
+          </div>
+          <div className="legend-row" aria-label="Map legend">
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#a61b1b" }} />
+              Priority zones #1–2: red / highest
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#9a5b00" }} />
+              Priority zones #3–4: amber / medium
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#1b5e36" }} />
+              Priority zones #5–6: green / lower
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#1b5e36" }} />
+              Roads: open — solid green line
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#1d5fa7" }} />
+              Roads: flooded — blue dashed line
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#a61b1b" }} />
+              Roads: blocked/damaged — red dotted line
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#9a5b00", borderRadius: "50%" }} />
+              Facilities — orange marker
+            </span>
+            <span className="legend-item">
+              <span className="swatch" style={{ background: "#0f4c5c", borderRadius: "50%" }} />
+              Precomputed detections — teal marker
+            </span>
           </div>
           <div ref={mapRef} className="map-box" aria-label="Disaster assessment map" />
         </div>

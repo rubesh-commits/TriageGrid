@@ -57,7 +57,7 @@ def get_scenario(request: Request) -> dict:
     for frame in data.flight_metadata:
         payload = frame.model_dump()
         payload["image_available"] = (
-            WEB_FRAMES_DIR / f"{frame.frame_id}.jpg"
+            WEB_FRAMES_DIR / f"{frame.frame_id}.webp"
         ).is_file() or (FRAMES_DIR / f"{frame.frame_id}.jpg").is_file()
         flights.append(payload)
     return {
@@ -74,14 +74,14 @@ def get_frame_image(frame_id: str, request: Request) -> FileResponse:
     if frame_id not in data.frames_by_id:
         raise HTTPException(status_code=404, detail="Unknown frame_id.")
 
-    for candidate in (
-        WEB_FRAMES_DIR / f"{frame_id}.jpg",
-        FRAMES_DIR / f"{frame_id}.jpg",
+    for candidate, mtype in (
+        (WEB_FRAMES_DIR / f"{frame_id}.webp", "image/webp"),
+        (FRAMES_DIR / f"{frame_id}.jpg", "image/jpeg"),
     ):
         if candidate.is_file():
             return FileResponse(
                 str(candidate),
-                media_type="image/jpeg",
+                media_type=mtype,
                 headers={"Cache-Control": "public, max-age=3600"},
             )
     raise HTTPException(status_code=404, detail="Frame image not bundled.")
