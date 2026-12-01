@@ -1,0 +1,128 @@
+{
+  "name": "Adyar-South Urban Flood (Synthetic)",
+  "description": "Illustrative 3 km x 3 km urban flood scenario with multi-temporal satellite/UAV fixtures.",
+  "bbox": [
+    80.205,
+    12.97,
+    80.235,
+    13.0
+  ],
+  "before_timestamp": "2026-11-28T06:00:00Z",
+  "after_timestamp": "2026-12-01T06:45:00Z",
+  "zones": [
+    {
+      "id": "zone-01",
+      "name": "North-West Industrial",
+      "population": 1800,
+      "center_lat": 12.9925,
+      "center_lon": 80.2125,
+      "bbox": [
+        80.205,
+        12.985,
+        80.22,
+        13.0
+      ],
+      "flooded_share": 0.25
+    },
+    {
+      "id": "zone-02",
+      "name": "North-East Riverfront",
+      "population": 4200,
+      "center_lat": 12.9925,
+      "center_lon": 80.2275,
+      "bbox": [
+        80.22,
+        12.985,
+        80.235,
+        13.0
+      ],
+      "flooded_share": 0.72
+    },
+    {
+      "id": "zone-03",
+      "name": "Central Market",
+      "population": 5600,
+      "center_lat": 12.98,
+      "center_lon": 80.2125,
+      "bbox": [
+        80.205,
+        12.975,
+        80.22,
+        12.985
+      ],
+      "flooded_share": 0.55
+    },
+    {
+      "id": "zone-04",
+      "name": "Central-East Lowlands",
+      "population": 3900,
+      "center_lat": 12.98,
+      "center_lon": 80.2275,
+      "bbox": [
+        80.22,
+        12.975,
+        80.235,
+        12.985
+      ],
+      "flooded_share": 0.8
+    },
+    {
+      "id": "zone-05",
+      "name": "South-West Residential",
+      "population": 2400,
+      "center_lat": 12.9725,
+      "center_lon": 80.2125,
+      "bbox": [
+        80.205,
+        12.97,
+        80.22,
+        12.975
+      ],
+      "flooded_share": 0.15
+    },
+    {
+      "id": "zone-06",
+      "name": "South-East Transit Hub",
+      "population": 3100,
+      "center_lat": 12.9725,
+      "center_lon": 80.2275,
+      "bbox": [
+        80.22,
+        12.97,
+        80.235,
+        12.975
+      ],
+      "flooded_share": 0.4
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "src-sat-before",
+      "name": "Satellite Pre-Event Optical",
+      "source_type": "satellite",
+      "timestamp": "2026-11-28T06:00:00Z",
+      "status": "simulated_fixture"
+    },
+    {
+      "id": "src-sat-after",
+      "name": "Satellite Post-Event Optical",
+      "source_type": "satellite",
+      "timestamp": "2026-12-01T06:15:00Z",
+      "status": "simulated_fixture"
+    },
+    {
+      "id": "src-uav-survey",
+      "name": "UAV Corridor Survey (12 frames)",
+      "source_type": "uav",
+      "timestamp": "2026-12-01T06:42:10Z",
+      "status": "simulated_fixture"
+    },
+    {
+      "id": "src-osm-roads",
+      "name": "Road Network & Critical Facilities",
+      "source_type": "gis",
+      "timestamp": "2026-12-01T06:30:00Z",
+      "status": "illustrative_osm_compatible"
+    }
+  ]
+}

@@ -1,0 +1,1565 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21244,
+          12.993876
+        ]
+      },
+      "properties": {
+        "id": "det-000001",
+        "object_class": "building",
+        "damage_level": "major",
+        "confidence": 0.91,
+        "bbox": [
+          1207.7,
+          250.0,
+          44.8,
+          32.4
+        ],
+        "frame_id": "uav-f-0001",
+        "timestamp": "2026-12-01T06:40:00Z",
+        "source": "satellite",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.229535,
+          12.990724
+        ]
+      },
+      "properties": {
+        "id": "det-000002",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.79,
+        "bbox": [
+          1233.0,
+          722.6,
+          61.4,
+          61.6
+        ],
+        "frame_id": "uav-f-0002",
+        "timestamp": "2026-12-01T06:40:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212096,
+          12.978759
+        ]
+      },
+      "properties": {
+        "id": "det-000003",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.93,
+        "bbox": [
+          358.4,
+          637.3,
+          62.2,
+          61.4
+        ],
+        "frame_id": "uav-f-0003",
+        "timestamp": "2026-12-01T06:41:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228991,
+          12.980459
+        ]
+      },
+      "properties": {
+        "id": "det-000004",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.77,
+        "bbox": [
+          1125.5,
+          556.8,
+          67.8,
+          47.8
+        ],
+        "frame_id": "uav-f-0004",
+        "timestamp": "2026-12-01T06:41:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211018,
+          12.972641
+        ]
+      },
+      "properties": {
+        "id": "det-000005",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.77,
+        "bbox": [
+          837.3,
+          284.9,
+          58.1,
+          76.4
+        ],
+        "frame_id": "uav-f-0005",
+        "timestamp": "2026-12-01T06:42:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227183,
+          12.97352
+        ]
+      },
+      "properties": {
+        "id": "det-000006",
+        "object_class": "building",
+        "damage_level": "major",
+        "confidence": 0.91,
+        "bbox": [
+          599.3,
+          352.6,
+          74.4,
+          61.0
+        ],
+        "frame_id": "uav-f-0006",
+        "timestamp": "2026-12-01T06:42:30Z",
+        "source": "satellite",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21136,
+          12.993481
+        ]
+      },
+      "properties": {
+        "id": "det-000007",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.78,
+        "bbox": [
+          800.1,
+          762.1,
+          42.7,
+          33.2
+        ],
+        "frame_id": "uav-f-0007",
+        "timestamp": "2026-12-01T06:43:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228035,
+          12.991196
+        ]
+      },
+      "properties": {
+        "id": "det-000008",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.79,
+        "bbox": [
+          1267.9,
+          482.0,
+          42.3,
+          58.1
+        ],
+        "frame_id": "uav-f-0008",
+        "timestamp": "2026-12-01T06:43:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211663,
+          12.979325
+        ]
+      },
+      "properties": {
+        "id": "det-000009",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.9,
+        "bbox": [
+          1222.4,
+          475.2,
+          56.4,
+          47.7
+        ],
+        "frame_id": "uav-f-0009",
+        "timestamp": "2026-12-01T06:44:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22714,
+          12.978409
+        ]
+      },
+      "properties": {
+        "id": "det-000010",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.96,
+        "bbox": [
+          735.7,
+          185.6,
+          39.6,
+          82.0
+        ],
+        "frame_id": "uav-f-0010",
+        "timestamp": "2026-12-01T06:44:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213635,
+          12.972582
+        ]
+      },
+      "properties": {
+        "id": "det-000011",
+        "object_class": "building",
+        "damage_level": "minor",
+        "confidence": 0.86,
+        "bbox": [
+          1208.6,
+          325.8,
+          94.0,
+          72.5
+        ],
+        "frame_id": "uav-f-0011",
+        "timestamp": "2026-12-01T06:45:00Z",
+        "source": "satellite",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228338,
+          12.974063
+        ]
+      },
+      "properties": {
+        "id": "det-000012",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.8,
+        "bbox": [
+          578.0,
+          205.4,
+          89.8,
+          55.7
+        ],
+        "frame_id": "uav-f-0012",
+        "timestamp": "2026-12-01T06:45:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212065,
+          12.993654
+        ]
+      },
+      "properties": {
+        "id": "det-000013",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.93,
+        "bbox": [
+          651.2,
+          561.9,
+          43.3,
+          76.5
+        ],
+        "frame_id": "uav-f-0001",
+        "timestamp": "2026-12-01T06:40:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.229635,
+          12.99086
+        ]
+      },
+      "properties": {
+        "id": "det-000014",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.9,
+        "bbox": [
+          1248.7,
+          457.2,
+          72.1,
+          62.4
+        ],
+        "frame_id": "uav-f-0002",
+        "timestamp": "2026-12-01T06:40:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212177,
+          12.978835
+        ]
+      },
+      "properties": {
+        "id": "det-000015",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.79,
+        "bbox": [
+          327.6,
+          447.2,
+          34.7,
+          57.7
+        ],
+        "frame_id": "uav-f-0003",
+        "timestamp": "2026-12-01T06:41:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228976,
+          12.980916
+        ]
+      },
+      "properties": {
+        "id": "det-000016",
+        "object_class": "building",
+        "damage_level": "major",
+        "confidence": 0.84,
+        "bbox": [
+          351.6,
+          566.6,
+          42.9,
+          80.1
+        ],
+        "frame_id": "uav-f-0004",
+        "timestamp": "2026-12-01T06:41:30Z",
+        "source": "satellite",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21103,
+          12.97246
+        ]
+      },
+      "properties": {
+        "id": "det-000017",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.93,
+        "bbox": [
+          1047.9,
+          148.8,
+          93.3,
+          57.1
+        ],
+        "frame_id": "uav-f-0005",
+        "timestamp": "2026-12-01T06:42:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227306,
+          12.973703
+        ]
+      },
+      "properties": {
+        "id": "det-000018",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.89,
+        "bbox": [
+          310.7,
+          489.5,
+          63.4,
+          80.8
+        ],
+        "frame_id": "uav-f-0006",
+        "timestamp": "2026-12-01T06:42:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211304,
+          12.993219
+        ]
+      },
+      "properties": {
+        "id": "det-000019",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.86,
+        "bbox": [
+          894.2,
+          333.4,
+          53.2,
+          59.1
+        ],
+        "frame_id": "uav-f-0007",
+        "timestamp": "2026-12-01T06:43:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228699,
+          12.991022
+        ]
+      },
+      "properties": {
+        "id": "det-000020",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.88,
+        "bbox": [
+          207.3,
+          768.3,
+          89.4,
+          39.3
+        ],
+        "frame_id": "uav-f-0008",
+        "timestamp": "2026-12-01T06:43:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212018,
+          12.978935
+        ]
+      },
+      "properties": {
+        "id": "det-000021",
+        "object_class": "building",
+        "damage_level": "destroyed",
+        "confidence": 0.93,
+        "bbox": [
+          355.7,
+          637.8,
+          50.0,
+          66.3
+        ],
+        "frame_id": "uav-f-0009",
+        "timestamp": "2026-12-01T06:44:00Z",
+        "source": "satellite",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227484,
+          12.978221
+        ]
+      },
+      "properties": {
+        "id": "det-000022",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.88,
+        "bbox": [
+          356.1,
+          839.2,
+          46.7,
+          33.9
+        ],
+        "frame_id": "uav-f-0010",
+        "timestamp": "2026-12-01T06:44:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213723,
+          12.972176
+        ]
+      },
+      "properties": {
+        "id": "det-000023",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.97,
+        "bbox": [
+          727.1,
+          766.4,
+          83.7,
+          48.5
+        ],
+        "frame_id": "uav-f-0011",
+        "timestamp": "2026-12-01T06:45:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228464,
+          12.973905
+        ]
+      },
+      "properties": {
+        "id": "det-000024",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.8,
+        "bbox": [
+          626.4,
+          511.1,
+          48.4,
+          80.7
+        ],
+        "frame_id": "uav-f-0012",
+        "timestamp": "2026-12-01T06:45:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211805,
+          12.993725
+        ]
+      },
+      "properties": {
+        "id": "det-000025",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.96,
+        "bbox": [
+          238.7,
+          451.5,
+          95.5,
+          78.4
+        ],
+        "frame_id": "uav-f-0001",
+        "timestamp": "2026-12-01T06:40:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.229757,
+          12.990743
+        ]
+      },
+      "properties": {
+        "id": "det-000026",
+        "object_class": "building",
+        "damage_level": "destroyed",
+        "confidence": 0.84,
+        "bbox": [
+          1516.2,
+          518.3,
+          52.2,
+          72.1
+        ],
+        "frame_id": "uav-f-0002",
+        "timestamp": "2026-12-01T06:40:30Z",
+        "source": "satellite",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212059,
+          12.978757
+        ]
+      },
+      "properties": {
+        "id": "det-000027",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.81,
+        "bbox": [
+          335.4,
+          687.2,
+          48.8,
+          80.7
+        ],
+        "frame_id": "uav-f-0003",
+        "timestamp": "2026-12-01T06:41:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228867,
+          12.980888
+        ]
+      },
+      "properties": {
+        "id": "det-000028",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.89,
+        "bbox": [
+          380.8,
+          771.0,
+          41.8,
+          41.3
+        ],
+        "frame_id": "uav-f-0004",
+        "timestamp": "2026-12-01T06:41:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.210807,
+          12.972266
+        ]
+      },
+      "properties": {
+        "id": "det-000029",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.97,
+        "bbox": [
+          1488.4,
+          273.1,
+          51.9,
+          72.4
+        ],
+        "frame_id": "uav-f-0005",
+        "timestamp": "2026-12-01T06:42:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227028,
+          12.973344
+        ]
+      },
+      "properties": {
+        "id": "det-000030",
+        "object_class": "road_damage",
+        "damage_level": "major",
+        "confidence": 0.79,
+        "bbox": [
+          944.7,
+          247.4,
+          32.9,
+          43.9
+        ],
+        "frame_id": "uav-f-0006",
+        "timestamp": "2026-12-01T06:42:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211103,
+          12.993139
+        ]
+      },
+      "properties": {
+        "id": "det-000031",
+        "object_class": "building",
+        "damage_level": "minor",
+        "confidence": 0.8,
+        "bbox": [
+          1190.7,
+          218.5,
+          64.4,
+          68.1
+        ],
+        "frame_id": "uav-f-0007",
+        "timestamp": "2026-12-01T06:43:00Z",
+        "source": "satellite",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22803,
+          12.991338
+        ]
+      },
+      "properties": {
+        "id": "det-000032",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.79,
+        "bbox": [
+          1370.5,
+          684.3,
+          79.3,
+          38.8
+        ],
+        "frame_id": "uav-f-0008",
+        "timestamp": "2026-12-01T06:43:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211535,
+          12.979494
+        ]
+      },
+      "properties": {
+        "id": "det-000033",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.91,
+        "bbox": [
+          1567.2,
+          433.5,
+          51.3,
+          57.4
+        ],
+        "frame_id": "uav-f-0009",
+        "timestamp": "2026-12-01T06:44:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227226,
+          12.978881
+        ]
+      },
+      "properties": {
+        "id": "det-000034",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.88,
+        "bbox": [
+          1588.7,
+          361.1,
+          91.2,
+          33.3
+        ],
+        "frame_id": "uav-f-0010",
+        "timestamp": "2026-12-01T06:44:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213527,
+          12.972573
+        ]
+      },
+      "properties": {
+        "id": "det-000035",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.89,
+        "bbox": [
+          1137.8,
+          213.6,
+          41.0,
+          53.8
+        ],
+        "frame_id": "uav-f-0011",
+        "timestamp": "2026-12-01T06:45:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228999,
+          12.974062
+        ]
+      },
+      "properties": {
+        "id": "det-000036",
+        "object_class": "building",
+        "damage_level": "none",
+        "confidence": 0.78,
+        "bbox": [
+          1569.9,
+          734.9,
+          61.9,
+          72.8
+        ],
+        "frame_id": "uav-f-0012",
+        "timestamp": "2026-12-01T06:45:30Z",
+        "source": "satellite",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212576,
+          12.993548
+        ]
+      },
+      "properties": {
+        "id": "det-000037",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.89,
+        "bbox": [
+          1424.1,
+          735.8,
+          46.9,
+          59.6
+        ],
+        "frame_id": "uav-f-0001",
+        "timestamp": "2026-12-01T06:40:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.229714,
+          12.990721
+        ]
+      },
+      "properties": {
+        "id": "det-000038",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.85,
+        "bbox": [
+          1475.1,
+          592.6,
+          58.4,
+          51.5
+        ],
+        "frame_id": "uav-f-0002",
+        "timestamp": "2026-12-01T06:40:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212247,
+          12.978338
+        ]
+      },
+      "properties": {
+        "id": "det-000039",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.81,
+        "bbox": [
+          1154.3,
+          796.8,
+          61.0,
+          44.9
+        ],
+        "frame_id": "uav-f-0003",
+        "timestamp": "2026-12-01T06:41:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228873,
+          12.980371
+        ]
+      },
+      "properties": {
+        "id": "det-000040",
+        "object_class": "road_damage",
+        "damage_level": "major",
+        "confidence": 0.89,
+        "bbox": [
+          1304.7,
+          762.9,
+          38.7,
+          35.5
+        ],
+        "frame_id": "uav-f-0004",
+        "timestamp": "2026-12-01T06:41:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.210889,
+          12.973025
+        ]
+      },
+      "properties": {
+        "id": "det-000041",
+        "object_class": "building",
+        "damage_level": "major",
+        "confidence": 0.8,
+        "bbox": [
+          410.4,
+          767.0,
+          51.9,
+          39.5
+        ],
+        "frame_id": "uav-f-0005",
+        "timestamp": "2026-12-01T06:42:00Z",
+        "source": "satellite",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227217,
+          12.973456
+        ]
+      },
+      "properties": {
+        "id": "det-000042",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.77,
+        "bbox": [
+          621.7,
+          260.2,
+          39.4,
+          33.1
+        ],
+        "frame_id": "uav-f-0006",
+        "timestamp": "2026-12-01T06:42:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211605,
+          12.9931
+        ]
+      },
+      "properties": {
+        "id": "det-000043",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.85,
+        "bbox": [
+          443.6,
+          166.9,
+          69.8,
+          67.4
+        ],
+        "frame_id": "uav-f-0007",
+        "timestamp": "2026-12-01T06:43:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228378,
+          12.991027
+        ]
+      },
+      "properties": {
+        "id": "det-000044",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.77,
+        "bbox": [
+          646.6,
+          505.3,
+          88.0,
+          76.3
+        ],
+        "frame_id": "uav-f-0008",
+        "timestamp": "2026-12-01T06:43:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211811,
+          12.978868
+        ]
+      },
+      "properties": {
+        "id": "det-000045",
+        "object_class": "road_damage",
+        "damage_level": "major",
+        "confidence": 0.77,
+        "bbox": [
+          464.6,
+          309.1,
+          48.0,
+          61.7
+        ],
+        "frame_id": "uav-f-0009",
+        "timestamp": "2026-12-01T06:44:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227326,
+          12.978421
+        ]
+      },
+      "properties": {
+        "id": "det-000046",
+        "object_class": "building",
+        "damage_level": "minor",
+        "confidence": 0.96,
+        "bbox": [
+          753.7,
+          520.4,
+          38.5,
+          75.3
+        ],
+        "frame_id": "uav-f-0010",
+        "timestamp": "2026-12-01T06:44:30Z",
+        "source": "satellite",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213603,
+          12.971962
+        ]
+      },
+      "properties": {
+        "id": "det-000047",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.94,
+        "bbox": [
+          321.8,
+          759.6,
+          89.8,
+          82.9
+        ],
+        "frame_id": "uav-f-0011",
+        "timestamp": "2026-12-01T06:45:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228857,
+          12.974061
+        ]
+      },
+      "properties": {
+        "id": "det-000048",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.88,
+        "bbox": [
+          1332.7,
+          628.8,
+          81.9,
+          39.0
+        ],
+        "frame_id": "uav-f-0012",
+        "timestamp": "2026-12-01T06:45:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21227,
+          12.993519
+        ]
+      },
+      "properties": {
+        "id": "det-000049",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.9,
+        "bbox": [
+          950.2,
+          785.7,
+          61.6,
+          52.0
+        ],
+        "frame_id": "uav-f-0001",
+        "timestamp": "2026-12-01T06:40:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22933,
+          12.991196
+        ]
+      },
+      "properties": {
+        "id": "det-000050",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.81,
+        "bbox": [
+          583.1,
+          239.4,
+          62.6,
+          53.7
+        ],
+        "frame_id": "uav-f-0002",
+        "timestamp": "2026-12-01T06:40:30Z",
+        "source": "uav",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212314,
+          12.978644
+        ]
+      },
+      "properties": {
+        "id": "det-000051",
+        "object_class": "building",
+        "damage_level": "destroyed",
+        "confidence": 0.83,
+        "bbox": [
+          737.4,
+          412.6,
+          53.0,
+          51.7
+        ],
+        "frame_id": "uav-f-0003",
+        "timestamp": "2026-12-01T06:41:00Z",
+        "source": "satellite",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22883,
+          12.980207
+        ]
+      },
+      "properties": {
+        "id": "det-000052",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.88,
+        "bbox": [
+          1592.9,
+          831.9,
+          62.8,
+          49.1
+        ],
+        "frame_id": "uav-f-0004",
+        "timestamp": "2026-12-01T06:41:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.210623,
+          12.972412
+        ]
+      },
+      "properties": {
+        "id": "det-000053",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.9,
+        "bbox": [
+          1434.1,
+          626.1,
+          83.5,
+          59.7
+        ],
+        "frame_id": "uav-f-0005",
+        "timestamp": "2026-12-01T06:42:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22706,
+          12.97371
+        ]
+      },
+      "properties": {
+        "id": "det-000054",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.95,
+        "bbox": [
+          624.0,
+          684.5,
+          45.0,
+          68.1
+        ],
+        "frame_id": "uav-f-0006",
+        "timestamp": "2026-12-01T06:42:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21161,
+          12.993392
+        ]
+      },
+      "properties": {
+        "id": "det-000055",
+        "object_class": "road_damage",
+        "damage_level": "major",
+        "confidence": 0.97,
+        "bbox": [
+          396.5,
+          592.1,
+          38.1,
+          69.7
+        ],
+        "frame_id": "uav-f-0007",
+        "timestamp": "2026-12-01T06:43:00Z",
+        "source": "uav",
+        "zone_id": "zone-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228636,
+          12.99113
+        ]
+      },
+      "properties": {
+        "id": "det-000056",
+        "object_class": "building",
+        "damage_level": "destroyed",
+        "confidence": 0.93,
+        "bbox": [
+          381.7,
+          857.3,
+          83.3,
+          62.9
+        ],
+        "frame_id": "uav-f-0008",
+        "timestamp": "2026-12-01T06:43:30Z",
+        "source": "satellite",
+        "zone_id": "zone-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.211458,
+          12.97948
+        ]
+      },
+      "properties": {
+        "id": "det-000057",
+        "object_class": "person",
+        "damage_level": "not_applicable",
+        "confidence": 0.9,
+        "bbox": [
+          1585.2,
+          334.1,
+          69.8,
+          36.9
+        ],
+        "frame_id": "uav-f-0009",
+        "timestamp": "2026-12-01T06:44:00Z",
+        "source": "uav",
+        "zone_id": "zone-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227343,
+          12.978264
+        ]
+      },
+      "properties": {
+        "id": "det-000058",
+        "object_class": "vehicle",
+        "damage_level": "not_applicable",
+        "confidence": 0.87,
+        "bbox": [
+          439.2,
+          561.2,
+          68.6,
+          56.2
+        ],
+        "frame_id": "uav-f-0010",
+        "timestamp": "2026-12-01T06:44:30Z",
+        "source": "uav",
+        "zone_id": "zone-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.213892,
+          12.97249
+        ]
+      },
+      "properties": {
+        "id": "det-000059",
+        "object_class": "flooded_area",
+        "damage_level": "not_applicable",
+        "confidence": 0.96,
+        "bbox": [
+          1318.9,
+          735.8,
+          63.5,
+          63.2
+        ],
+        "frame_id": "uav-f-0011",
+        "timestamp": "2026-12-01T06:45:00Z",
+        "source": "uav",
+        "zone_id": "zone-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.228222,
+          12.973987
+        ]
+      },
+      "properties": {
+        "id": "det-000060",
+        "object_class": "road_damage",
+        "damage_level": "minor",
+        "confidence": 0.85,
+        "bbox": [
+          378.4,
+          215.9,
+          37.6,
+          66.2
+        ],
+        "frame_id": "uav-f-0012",
+        "timestamp": "2026-12-01T06:45:30Z",
+        "source": "uav",
+        "zone_id": "zone-06"
+      }
+    }
+  ]
+}

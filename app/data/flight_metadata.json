@@ -1,0 +1,230 @@
+[
+  {
+    "frame_id": "uav-f-0001",
+    "timestamp": "2026-12-01T06:40:00Z",
+    "uav": {
+      "lat": 12.993596,
+      "lon": 80.212256,
+      "height_m": 100.8,
+      "heading_deg": 0.0,
+      "pitch_deg": 83.9
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0002",
+    "timestamp": "2026-12-01T06:40:30Z",
+    "uav": {
+      "lat": 12.990877,
+      "lon": 80.229402,
+      "height_m": 97.8,
+      "heading_deg": 30.0,
+      "pitch_deg": 85.7
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0003",
+    "timestamp": "2026-12-01T06:41:00Z",
+    "uav": {
+      "lat": 12.978512,
+      "lon": 80.212302,
+      "height_m": 86.1,
+      "heading_deg": 60.0,
+      "pitch_deg": 88.5
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0004",
+    "timestamp": "2026-12-01T06:41:30Z",
+    "uav": {
+      "lat": 12.980575,
+      "lon": 80.228791,
+      "height_m": 88.3,
+      "heading_deg": 90.0,
+      "pitch_deg": 74.5
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0005",
+    "timestamp": "2026-12-01T06:42:00Z",
+    "uav": {
+      "lat": 12.972718,
+      "lon": 80.210755,
+      "height_m": 99.8,
+      "heading_deg": 120.0,
+      "pitch_deg": 82.6
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0006",
+    "timestamp": "2026-12-01T06:42:30Z",
+    "uav": {
+      "lat": 12.973532,
+      "lon": 80.226918,
+      "height_m": 104.1,
+      "heading_deg": 150.0,
+      "pitch_deg": 87.9
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0007",
+    "timestamp": "2026-12-01T06:43:00Z",
+    "uav": {
+      "lat": 12.993614,
+      "lon": 80.211279,
+      "height_m": 89.0,
+      "heading_deg": 180.0,
+      "pitch_deg": 70.9
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0008",
+    "timestamp": "2026-12-01T06:43:30Z",
+    "uav": {
+      "lat": 12.991117,
+      "lon": 80.228232,
+      "height_m": 97.3,
+      "heading_deg": 210.0,
+      "pitch_deg": 89.4
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0009",
+    "timestamp": "2026-12-01T06:44:00Z",
+    "uav": {
+      "lat": 12.979303,
+      "lon": 80.211982,
+      "height_m": 89.1,
+      "heading_deg": 240.0,
+      "pitch_deg": 73.8
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0010",
+    "timestamp": "2026-12-01T06:44:30Z",
+    "uav": {
+      "lat": 12.97852,
+      "lon": 80.227403,
+      "height_m": 81.8,
+      "heading_deg": 270.0,
+      "pitch_deg": 83.4
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0011",
+    "timestamp": "2026-12-01T06:45:00Z",
+    "uav": {
+      "lat": 12.972249,
+      "lon": 80.213831,
+      "height_m": 96.0,
+      "heading_deg": 300.0,
+      "pitch_deg": 76.2
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  {
+    "frame_id": "uav-f-0012",
+    "timestamp": "2026-12-01T06:45:30Z",
+    "uav": {
+      "lat": 12.973829,
+      "lon": 80.228719,
+      "height_m": 86.6,
+      "heading_deg": 330.0,
+      "pitch_deg": 75.8
+    },
+    "camera": {
+      "fx": 1400.0,
+      "fy": 1400.0,
+      "cx": 960.0,
+      "cy": 540.0
+    },
+    "image_width": 1920,
+    "image_height": 1080
+  }
+]

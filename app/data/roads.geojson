@@ -1,0 +1,885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.972
+          ],
+          [
+            80.2135,
+            12.972
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-001",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.972
+          ],
+          [
+            80.207,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-002",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.972
+          ],
+          [
+            80.22,
+            12.972
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-003",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.972
+          ],
+          [
+            80.2135,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-004",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.972
+          ],
+          [
+            80.2265,
+            12.972
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-005",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.972
+          ],
+          [
+            80.22,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-006",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.972
+          ],
+          [
+            80.233,
+            12.972
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-007",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.972
+          ],
+          [
+            80.2265,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-008",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.233,
+            12.972
+          ],
+          [
+            80.233,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-009",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.9785
+          ],
+          [
+            80.2135,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-010",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.9785
+          ],
+          [
+            80.207,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-011",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.9785
+          ],
+          [
+            80.22,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-012",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.9785
+          ],
+          [
+            80.2135,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-013",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.9785
+          ],
+          [
+            80.2265,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-014",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.9785
+          ],
+          [
+            80.22,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-015",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.9785
+          ],
+          [
+            80.233,
+            12.9785
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-016",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.9785
+          ],
+          [
+            80.2265,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-017",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.233,
+            12.9785
+          ],
+          [
+            80.233,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-018",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.985
+          ],
+          [
+            80.2135,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-019",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.985
+          ],
+          [
+            80.207,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-020",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.985
+          ],
+          [
+            80.22,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-021",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.985
+          ],
+          [
+            80.2135,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-022",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.985
+          ],
+          [
+            80.2265,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-023",
+        "length_m": 650.0,
+        "speed_kmh": 12.0,
+        "status": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.985
+          ],
+          [
+            80.22,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-024",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.985
+          ],
+          [
+            80.233,
+            12.985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-025",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.985
+          ],
+          [
+            80.2265,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-026",
+        "length_m": 750.0,
+        "speed_kmh": 10.0,
+        "status": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.233,
+            12.985
+          ],
+          [
+            80.233,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-027",
+        "length_m": 750.0,
+        "speed_kmh": 10.0,
+        "status": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.9915
+          ],
+          [
+            80.2135,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-028",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.9915
+          ],
+          [
+            80.207,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-029",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.9915
+          ],
+          [
+            80.22,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-030",
+        "length_m": 650.0,
+        "speed_kmh": 5.0,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.9915
+          ],
+          [
+            80.2135,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-031",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.9915
+          ],
+          [
+            80.2265,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-032",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.9915
+          ],
+          [
+            80.22,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-033",
+        "length_m": 750.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.9915
+          ],
+          [
+            80.233,
+            12.9915
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-034",
+        "length_m": 650.0,
+        "speed_kmh": 12.0,
+        "status": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.9915
+          ],
+          [
+            80.2265,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-035",
+        "length_m": 750.0,
+        "speed_kmh": 10.0,
+        "status": "damaged"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.233,
+            12.9915
+          ],
+          [
+            80.233,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-036",
+        "length_m": 750.0,
+        "speed_kmh": 10.0,
+        "status": "damaged"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.207,
+            12.998
+          ],
+          [
+            80.2135,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-037",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2135,
+            12.998
+          ],
+          [
+            80.22,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-038",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.22,
+            12.998
+          ],
+          [
+            80.2265,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-039",
+        "length_m": 650.0,
+        "speed_kmh": 12.0,
+        "status": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.998
+          ],
+          [
+            80.233,
+            12.998
+          ]
+        ]
+      },
+      "properties": {
+        "id": "road-040",
+        "length_m": 650.0,
+        "speed_kmh": 35.0,
+        "status": "open"
+      }
+    }
+  ]
+}

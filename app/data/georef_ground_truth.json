@@ -1,0 +1,182 @@
+[
+  {
+    "id": "gt-001",
+    "true_lat": 12.9936217,
+    "true_lon": 80.2124776,
+    "frame_id": "uav-f-0001"
+  },
+  {
+    "id": "gt-002",
+    "true_lat": 12.9908597,
+    "true_lon": 80.2292425,
+    "frame_id": "uav-f-0002"
+  },
+  {
+    "id": "gt-003",
+    "true_lat": 12.9784091,
+    "true_lon": 80.2124834,
+    "frame_id": "uav-f-0003"
+  },
+  {
+    "id": "gt-004",
+    "true_lat": 12.9806748,
+    "true_lon": 80.2290929,
+    "frame_id": "uav-f-0004"
+  },
+  {
+    "id": "gt-005",
+    "true_lat": 12.9728234,
+    "true_lon": 80.2111331,
+    "frame_id": "uav-f-0005"
+  },
+  {
+    "id": "gt-006",
+    "true_lat": 12.9733013,
+    "true_lon": 80.2266329,
+    "frame_id": "uav-f-0006"
+  },
+  {
+    "id": "gt-007",
+    "true_lat": 12.9934279,
+    "true_lon": 80.2113642,
+    "frame_id": "uav-f-0007"
+  },
+  {
+    "id": "gt-008",
+    "true_lat": 12.9912798,
+    "true_lon": 80.2282807,
+    "frame_id": "uav-f-0008"
+  },
+  {
+    "id": "gt-009",
+    "true_lat": 12.9793594,
+    "true_lon": 80.2116633,
+    "frame_id": "uav-f-0009"
+  },
+  {
+    "id": "gt-010",
+    "true_lat": 12.9784423,
+    "true_lon": 80.2274815,
+    "frame_id": "uav-f-0010"
+  },
+  {
+    "id": "gt-011",
+    "true_lat": 12.9724041,
+    "true_lon": 80.2138846,
+    "frame_id": "uav-f-0011"
+  },
+  {
+    "id": "gt-012",
+    "true_lat": 12.9737609,
+    "true_lon": 80.2284555,
+    "frame_id": "uav-f-0012"
+  },
+  {
+    "id": "gt-013",
+    "true_lat": 12.993854,
+    "true_lon": 80.2123697,
+    "frame_id": "uav-f-0001"
+  },
+  {
+    "id": "gt-014",
+    "true_lat": 12.9908359,
+    "true_lon": 80.2294574,
+    "frame_id": "uav-f-0002"
+  },
+  {
+    "id": "gt-015",
+    "true_lat": 12.9788151,
+    "true_lon": 80.2121656,
+    "frame_id": "uav-f-0003"
+  },
+  {
+    "id": "gt-016",
+    "true_lat": 12.9803354,
+    "true_lon": 80.2291009,
+    "frame_id": "uav-f-0004"
+  },
+  {
+    "id": "gt-017",
+    "true_lat": 12.9726761,
+    "true_lon": 80.2108967,
+    "frame_id": "uav-f-0005"
+  },
+  {
+    "id": "gt-018",
+    "true_lat": 12.9737365,
+    "true_lon": 80.2269869,
+    "frame_id": "uav-f-0006"
+  },
+  {
+    "id": "gt-019",
+    "true_lat": 12.9931673,
+    "true_lon": 80.2110522,
+    "frame_id": "uav-f-0007"
+  },
+  {
+    "id": "gt-020",
+    "true_lat": 12.991429,
+    "true_lon": 80.227969,
+    "frame_id": "uav-f-0008"
+  },
+  {
+    "id": "gt-021",
+    "true_lat": 12.9791206,
+    "true_lon": 80.2119661,
+    "frame_id": "uav-f-0009"
+  },
+  {
+    "id": "gt-022",
+    "true_lat": 12.9782728,
+    "true_lon": 80.2274856,
+    "frame_id": "uav-f-0010"
+  },
+  {
+    "id": "gt-023",
+    "true_lat": 12.9724332,
+    "true_lon": 80.2137623,
+    "frame_id": "uav-f-0011"
+  },
+  {
+    "id": "gt-024",
+    "true_lat": 12.9737382,
+    "true_lon": 80.2284483,
+    "frame_id": "uav-f-0012"
+  },
+  {
+    "id": "gt-025",
+    "true_lat": 12.9938027,
+    "true_lon": 80.2118675,
+    "frame_id": "uav-f-0001"
+  },
+  {
+    "id": "gt-026",
+    "true_lat": 12.9909741,
+    "true_lon": 80.2291378,
+    "frame_id": "uav-f-0002"
+  },
+  {
+    "id": "gt-027",
+    "true_lat": 12.9786252,
+    "true_lon": 80.2120876,
+    "frame_id": "uav-f-0003"
+  },
+  {
+    "id": "gt-028",
+    "true_lat": 12.9804559,
+    "true_lon": 80.2292142,
+    "frame_id": "uav-f-0004"
+  },
+  {
+    "id": "gt-029",
+    "true_lat": 12.9729105,
+    "true_lon": 80.2112345,
+    "frame_id": "uav-f-0005"
+  },
+  {
+    "id": "gt-030",
+    "true_lat": 12.9735705,
+    "true_lon": 80.2267933,
+    "frame_id": "uav-f-0006"
+  }
+]

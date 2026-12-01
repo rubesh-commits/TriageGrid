@@ -1,0 +1,41 @@
+[
+  {
+    "id": "base-west",
+    "name": "West Command Depot",
+    "lat": 12.972,
+    "lon": 80.207,
+    "units": {
+      "rescue_boat": 3,
+      "sar_team": 3,
+      "ambulance": 4,
+      "relief_truck": 4,
+      "medical_team": 3
+    }
+  },
+  {
+    "id": "base-south",
+    "name": "South Staging Base",
+    "lat": 12.972,
+    "lon": 80.228,
+    "units": {
+      "rescue_boat": 2,
+      "sar_team": 2,
+      "ambulance": 3,
+      "relief_truck": 3,
+      "medical_team": 2
+    }
+  },
+  {
+    "id": "base-north",
+    "name": "North-West Fire Station",
+    "lat": 12.998,
+    "lon": 80.207,
+    "units": {
+      "rescue_boat": 2,
+      "sar_team": 2,
+      "ambulance": 2,
+      "relief_truck": 2,
+      "medical_team": 2
+    }
+  }
+]

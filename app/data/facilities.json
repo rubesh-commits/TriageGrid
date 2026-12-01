@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fac-01",
+    "name": "Metro General Hospital",
+    "facility_type": "hospital",
+    "lat": 12.981,
+    "lon": 80.213,
+    "zone_id": "zone-03"
+  },
+  {
+    "id": "fac-02",
+    "name": "Riverfront Relief Shelter",
+    "facility_type": "shelter",
+    "lat": 12.992,
+    "lon": 80.226,
+    "zone_id": "zone-02"
+  },
+  {
+    "id": "fac-03",
+    "name": "Central High School",
+    "facility_type": "school",
+    "lat": 12.982,
+    "lon": 80.226,
+    "zone_id": "zone-04"
+  },
+  {
+    "id": "fac-04",
+    "name": "South-West Community Clinic",
+    "facility_type": "hospital",
+    "lat": 12.973,
+    "lon": 80.211,
+    "zone_id": "zone-05"
+  },
+  {
+    "id": "fac-05",
+    "name": "Transit Hub Shelter",
+    "facility_type": "shelter",
+    "lat": 12.973,
+    "lon": 80.228,
+    "zone_id": "zone-06"
+  }
+]
