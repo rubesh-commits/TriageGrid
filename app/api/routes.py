@@ -5,14 +5,17 @@ from __future__ import annotations
 import hashlib
 import json
 
+import numpy as np
 from fastapi import APIRouter, HTTPException, Request, Response
+from PIL import Image
 
 from app.agents.orchestrator import run_analysis
 from app.agents.prompts import AGENT_PROMPTS
 from app.config import settings
+from app.core.detector import FRAMES_DIR, Detector
 from app.core.evaluation import evaluate_georeferencing
 from app.core.export import detections_to_csv, detections_to_geojson
-from app.core.georeference import pixel_to_ground
+from app.core.georeference import georeference_batch, pixel_to_ground
 from app.core.loaders import AppData
 from app.core.routing import shortest_route
 from app.schemas import (
@@ -216,3 +219,47 @@ def get_coverage() -> list[dict]:
 def get_prompts() -> list[dict]:
     """Return structured agent prompts."""
     return AGENT_PROMPTS
+
+
+@router.get("/api/detect/{frame_id}")
+def detect_frame(frame_id: str, request: Request) -> dict:
+    """Run ONNX object detection + classical CV flood extraction on an allowlisted UAV frame."""
+    data = _get_data(request)
+    if frame_id not in data.frames_by_id:
+        raise HTTPException(status_code=404, detail="Unknown frame_id.")
+
+    img_path = FRAMES_DIR / f"{frame_id}.jpg"
+    if not img_path.is_file():
+        raise HTTPException(status_code=404, detail="Frame image not bundled.")
+
+    detector: Detector = request.app.state.detector
+    with Image.open(img_path) as img:
+        rgb = img.convert("RGB")
+        result = detector.detect_image(rgb)
+
+    frame = data.frames_by_id[frame_id]
+    dets = result["detections"]
+    if dets:
+        u_arr = np.array([d["bbox"][0] + d["bbox"][2] / 2.0 for d in dets], dtype=float)
+        v_arr = np.array([d["bbox"][1] + d["bbox"][3] / 2.0 for d in dets], dtype=float)
+        n = len(dets)
+        lats, lons = georeference_batch(
+            u_arr,
+            v_arr,
+            np.full(n, frame.uav.lat),
+            np.full(n, frame.uav.lon),
+            np.full(n, frame.uav.height_m),
+            np.full(n, frame.uav.heading_deg),
+            np.full(n, frame.uav.pitch_deg),
+            frame.camera.fx,
+            frame.camera.fy,
+            frame.camera.cx,
+            frame.camera.cy,
+        )
+        for d, lat, lon in zip(dets, lats, lons):
+            d["lat"] = round(float(lat), 7)
+            d["lon"] = round(float(lon), 7)
+
+    result["frame_id"] = frame_id
+    result["pose_status"] = "simulated"
+    return result

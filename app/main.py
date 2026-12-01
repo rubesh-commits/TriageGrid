@@ -13,6 +13,7 @@ from fastapi.staticfiles import StaticFiles
 
 from app.api.routes import router
 from app.config import settings
+from app.core.detector import Detector
 from app.core.loaders import load_all_data
 from app.security import (
     BodySizeLimitMiddleware,
@@ -27,6 +28,7 @@ def create_app(rate_limit_per_minute: int | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         app.state.data = load_all_data()
+        app.state.detector = Detector()
         app.state.analysis_cache = {}
         yield
 
