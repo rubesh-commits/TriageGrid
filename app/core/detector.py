@@ -233,6 +233,7 @@ def extract_flooded_regions(
 class Detector:
     """Stateless ONNX object detector loaded once at startup."""
 
+    # Deliverable 2: live UAV detection with graceful classical-CV fallback when onnxruntime is unavailable.
     def __init__(self, model_path: Path = MODEL_PATH) -> None:
         self.model_path = model_path
         self.session = None

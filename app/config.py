@@ -15,6 +15,7 @@ class Settings(BaseSettings):
     port: int = 8080
     allowed_origins: str = ""
     rate_limit_per_minute: int = 60
+    # Reserved config flags; LLM narration is inactive in the deterministic pipeline.
     enable_llm_narration: bool = False
     llm_api_key: str = ""
     google_maps_api_key: str = ""

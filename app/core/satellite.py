@@ -238,6 +238,8 @@ def analyse_satellite(
 
 @lru_cache(maxsize=1)
 def load_satellite_analysis() -> SatelliteAnalysis:
+    """Compute live pixel-wise flood change from before/after satellite tiles."""
+    # Deliverable 3: real differencing is applied to deliberately synthetic satellite tiles.
     """Load the bundled satellite pair and compute the analysis once per process."""
     if not BEFORE_PATH.is_file() or not AFTER_PATH.is_file():
         raise FileNotFoundError(

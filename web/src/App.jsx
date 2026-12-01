@@ -94,6 +94,7 @@ export default function App() {
   const [statusMsg, setStatusMsg] = useState("Loading scenario...");
 
   useEffect(() => {
+    // Load scenario, GIS layers, and deterministic 5-agent analysis once on mount.
     Promise.all([
       fetchJson("/api/scenario"),
       fetchJson("/api/roads"),

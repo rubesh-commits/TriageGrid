@@ -350,3 +350,18 @@ Put this `README.md` at the repository root on GitHub. A simple first publish fl
 ```
 
 No other project files are required for GitHub to render this page.
+
+---
+
+## Deliverables Map
+
+For a complete requirement-by-requirement traceability table, see [docs/problem-statement-alignment.md](docs/problem-statement-alignment.md).
+
+**How to demo each deliverable:**
+1. **Overview** (`/`): Operations brief, ranked zones, road-status map with legend.
+2. **UAV Viewer**: Real aerial WebP frames (`/api/frames/{frame_id}`), live detector/CV overlays (`/api/detect/{frame_id}`), and annotated MP4 (`/api/media/annotated_video`).
+3. **Satellite Change**: Before/after slider (`/api/satellite/before`, `/api/satellite/after`), live change overlay (`/api/satellite/change.png`), and GeoJSON export (`/api/satellite/change.geojson`).
+4. **Georeferencing Lab**: Live pixel-to-ground calculator (`/api/georeference`), NMEA 0183 parser (`/api/gnss/parse`), and per-mode accuracy vs 10 m target (`/api/georeference/evaluation`).
+5. **Agents**: Five-agent deterministic execution trace (`/api/analysis/run`).
+6. **Response Plan**: Priority ranking, shortest-time dispatch routes (`/api/route`), and unmet needs.
+7. **Data & Exports**: GeoJSON and CSV detection downloads (`/api/export/detections.geojson`, `/api/export/detections.csv`).

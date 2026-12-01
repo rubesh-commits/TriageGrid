@@ -26,7 +26,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
     zones = [
         {
             "id": "zone-01",
-            "name": "North-West Industrial",
+            "name": "Zone A",
             "population": 1800,
             "center_lat": 12.9925,
             "center_lon": 80.2125,
@@ -35,7 +35,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         },
         {
             "id": "zone-02",
-            "name": "North-East Riverfront",
+            "name": "Zone B",
             "population": 4200,
             "center_lat": 12.9925,
             "center_lon": 80.2275,
@@ -44,7 +44,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         },
         {
             "id": "zone-03",
-            "name": "Central Market",
+            "name": "Zone C",
             "population": 5600,
             "center_lat": 12.9800,
             "center_lon": 80.2125,
@@ -53,7 +53,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         },
         {
             "id": "zone-04",
-            "name": "Central-East Lowlands",
+            "name": "Zone D",
             "population": 3900,
             "center_lat": 12.9800,
             "center_lon": 80.2275,
@@ -62,7 +62,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         },
         {
             "id": "zone-05",
-            "name": "South-West Residential",
+            "name": "Zone E",
             "population": 2400,
             "center_lat": 12.9725,
             "center_lon": 80.2125,
@@ -71,7 +71,7 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         },
         {
             "id": "zone-06",
-            "name": "South-East Transit Hub",
+            "name": "Zone F",
             "population": 3100,
             "center_lat": 12.9725,
             "center_lon": 80.2275,
