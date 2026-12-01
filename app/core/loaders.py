@@ -47,14 +47,19 @@ def load_all_data(data_dir: Path | None = None) -> AppData:
     d = data_dir or settings.data_dir
 
     scenario = ScenarioData.model_validate(_read_json(d / "scenario.json"))
-    detections = DetectionCollection.model_validate(_read_json(d / "detections.geojson"))
+    detections = DetectionCollection.model_validate(
+        _read_json(d / "detections.geojson")
+    )
 
     raw_frames = _read_json(d / "flight_metadata.json")
     flight_metadata = [FlightFrameMeta.model_validate(item) for item in raw_frames]
     frames_by_id = {f.frame_id: f for f in flight_metadata}
 
     roads_geojson = _read_json(d / "roads.geojson")
-    if not isinstance(roads_geojson, dict) or roads_geojson.get("type") != "FeatureCollection":
+    if (
+        not isinstance(roads_geojson, dict)
+        or roads_geojson.get("type") != "FeatureCollection"
+    ):
         raise ValueError("roads.geojson must be a GeoJSON FeatureCollection")
     road_graph = build_road_graph(roads_geojson)
 

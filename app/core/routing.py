@@ -58,7 +58,9 @@ def filter_graph_for_vehicle(graph: nx.Graph, vehicle_type: VehicleType) -> nx.G
     return filtered
 
 
-def find_nearest_node(graph: nx.Graph, lat: float, lon: float) -> tuple[float, float] | None:
+def find_nearest_node(
+    graph: nx.Graph, lat: float, lon: float
+) -> tuple[float, float] | None:
     """Find the closest graph node to (lat, lon) by haversine distance."""
     best_node = None
     best_dist = float("inf")

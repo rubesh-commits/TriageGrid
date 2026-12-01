@@ -16,7 +16,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0002",
@@ -35,7 +37,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0003",
@@ -54,7 +58,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0004",
@@ -73,7 +79,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0005",
@@ -92,7 +100,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0006",
@@ -111,7 +121,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0007",
@@ -130,7 +142,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0008",
@@ -149,7 +163,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0009",
@@ -168,7 +184,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0010",
@@ -187,7 +205,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0011",
@@ -206,7 +226,9 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   },
   {
     "frame_id": "uav-f-0012",
@@ -225,6 +247,8 @@
       "cy": 540.0
     },
     "image_width": 1920,
-    "image_height": 1080
+    "image_height": 1080,
+    "constellation": "NAVIC",
+    "source": "simulated"
   }
 ]

@@ -1,4 +1,4 @@
-"""Seeded synthetic scenario data generator for ResQNet."""
+"""Seeded synthetic scenario data generator for TriageGrid."""
 
 from __future__ import annotations
 
@@ -141,6 +141,8 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
                 "camera": camera,
                 "image_width": 1920,
                 "image_height": 1080,
+                "constellation": "NAVIC",
+                "source": "simulated",
             }
         )
 
@@ -162,7 +164,9 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
             # Higher damage in zones 2, 3, 4
             zid = zones[idx % len(zones)]["id"]
             if zid in ("zone-02", "zone-03", "zone-04"):
-                dmg = str(rng.choice(["minor", "major", "destroyed"], p=[0.2, 0.45, 0.35]))
+                dmg = str(
+                    rng.choice(["minor", "major", "destroyed"], p=[0.2, 0.45, 0.35])
+                )
             else:
                 dmg = str(rng.choice(damage_levels_building, p=[0.4, 0.35, 0.2, 0.05]))
         elif obj_cls == "road_damage":
@@ -173,19 +177,29 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
         # Assign zone_id by nearest zone center
         best_z = min(
             zones,
-            key=lambda zn: (zn["center_lat"] - lat) ** 2 + (zn["center_lon"] - lon) ** 2,
+            key=lambda zn: (
+                (zn["center_lat"] - lat) ** 2 + (zn["center_lon"] - lon) ** 2
+            ),
         )
 
         features.append(
             {
                 "type": "Feature",
-                "geometry": {"type": "Point", "coordinates": [round(lon, 6), round(lat, 6)]},
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [round(lon, 6), round(lat, 6)],
+                },
                 "properties": {
                     "id": f"det-{idx + 1:06d}",
                     "object_class": obj_cls,
                     "damage_level": dmg,
                     "confidence": round(float(rng.uniform(0.76, 0.98)), 2),
-                    "bbox": [round(u_px - bw / 2, 1), round(v_px - bh / 2, 1), round(bw, 1), round(bh, 1)],
+                    "bbox": [
+                        round(u_px - bw / 2, 1),
+                        round(v_px - bh / 2, 1),
+                        round(bw, 1),
+                        round(bh, 1),
+                    ],
                     "frame_id": frame["frame_id"],
                     "timestamp": frame["timestamp"],
                     "source": "uav" if idx % 5 != 0 else "satellite",
@@ -255,11 +269,46 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
     roads = {"type": "FeatureCollection", "features": road_features}
 
     facilities = [
-        {"id": "fac-01", "name": "Metro General Hospital", "facility_type": "hospital", "lat": 12.981, "lon": 80.213, "zone_id": "zone-03"},
-        {"id": "fac-02", "name": "Riverfront Relief Shelter", "facility_type": "shelter", "lat": 12.992, "lon": 80.226, "zone_id": "zone-02"},
-        {"id": "fac-03", "name": "Central High School", "facility_type": "school", "lat": 12.982, "lon": 80.226, "zone_id": "zone-04"},
-        {"id": "fac-04", "name": "South-West Community Clinic", "facility_type": "hospital", "lat": 12.973, "lon": 80.211, "zone_id": "zone-05"},
-        {"id": "fac-05", "name": "Transit Hub Shelter", "facility_type": "shelter", "lat": 12.973, "lon": 80.228, "zone_id": "zone-06"},
+        {
+            "id": "fac-01",
+            "name": "Metro General Hospital",
+            "facility_type": "hospital",
+            "lat": 12.981,
+            "lon": 80.213,
+            "zone_id": "zone-03",
+        },
+        {
+            "id": "fac-02",
+            "name": "Riverfront Relief Shelter",
+            "facility_type": "shelter",
+            "lat": 12.992,
+            "lon": 80.226,
+            "zone_id": "zone-02",
+        },
+        {
+            "id": "fac-03",
+            "name": "Central High School",
+            "facility_type": "school",
+            "lat": 12.982,
+            "lon": 80.226,
+            "zone_id": "zone-04",
+        },
+        {
+            "id": "fac-04",
+            "name": "South-West Community Clinic",
+            "facility_type": "hospital",
+            "lat": 12.973,
+            "lon": 80.211,
+            "zone_id": "zone-05",
+        },
+        {
+            "id": "fac-05",
+            "name": "Transit Hub Shelter",
+            "facility_type": "shelter",
+            "lat": 12.973,
+            "lon": 80.228,
+            "zone_id": "zone-06",
+        },
     ]
 
     resources = [
@@ -268,21 +317,39 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
             "name": "West Command Depot",
             "lat": 12.972,
             "lon": 80.207,
-            "units": {"rescue_boat": 3, "sar_team": 3, "ambulance": 4, "relief_truck": 4, "medical_team": 3},
+            "units": {
+                "rescue_boat": 3,
+                "sar_team": 3,
+                "ambulance": 4,
+                "relief_truck": 4,
+                "medical_team": 3,
+            },
         },
         {
             "id": "base-south",
             "name": "South Staging Base",
             "lat": 12.972,
             "lon": 80.228,
-            "units": {"rescue_boat": 2, "sar_team": 2, "ambulance": 3, "relief_truck": 3, "medical_team": 2},
+            "units": {
+                "rescue_boat": 2,
+                "sar_team": 2,
+                "ambulance": 3,
+                "relief_truck": 3,
+                "medical_team": 2,
+            },
         },
         {
             "id": "base-north",
             "name": "North-West Fire Station",
             "lat": 12.998,
             "lon": 80.207,
-            "units": {"rescue_boat": 2, "sar_team": 2, "ambulance": 2, "relief_truck": 2, "medical_team": 2},
+            "units": {
+                "rescue_boat": 2,
+                "sar_team": 2,
+                "ambulance": 2,
+                "relief_truck": 2,
+                "medical_team": 2,
+            },
         },
     ]
 
@@ -318,7 +385,9 @@ def generate(seed: int = 42, out_dir: Path = DATA_DIR) -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Generate ResQNet scenario fixtures.")
+    parser = argparse.ArgumentParser(
+        description="Generate TriageGrid scenario fixtures."
+    )
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     generate(seed=args.seed)

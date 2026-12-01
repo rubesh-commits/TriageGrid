@@ -9,13 +9,18 @@ from app.agents.prioritiser import PrioritiserAgent
 from app.agents.response_planner import ResponsePlannerAgent
 from app.agents.spatial_reasoner import SpatialReasonerAgent
 from app.config import settings
+from app.core.detector import Detector
 from app.core.loaders import AppData
 
 
-def run_analysis(data: AppData, weights: dict[str, float] | None = None) -> dict:
+def run_analysis(
+    data: AppData,
+    weights: dict[str, float] | None = None,
+    detector: Detector | None = None,
+) -> dict:
     """Execute the five-agent pipeline and return trace, ranked zones, and deployment plan."""
     w = weights if weights is not None else settings.scoring_weights
-    context = AnalysisContext(data=data, weights=w)
+    context = AnalysisContext(data=data, weights=w, detector=detector)
 
     agents = [
         ImageInterpreterAgent(),

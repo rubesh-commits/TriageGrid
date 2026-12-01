@@ -32,7 +32,8 @@ class SpatialReasonerAgent:
             nearby_facs = [
                 f
                 for f in facilities
-                if f.zone_id == z.id or haversine_m(z.center_lat, z.center_lon, f.lat, f.lon) <= 500.0
+                if f.zone_id == z.id
+                or haversine_m(z.center_lat, z.center_lon, f.lat, f.lon) <= 500.0
             ]
             has_hospital = any(f.facility_type == "hospital" for f in nearby_facs)
 

@@ -11,14 +11,17 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
   const detections = scenarioData?.detections?.features || [];
   const zones = scenarioData?.scenario?.zones || [];
   const ranked = analysis?.ranked_zones || [];
-  const damagedBuildings = detections.filter(
-    (d) => d.properties.object_class === "building" && ["major", "destroyed"].includes(d.properties.damage_level)
+  const topZone = ranked[0] || null;
+  const exposedPop = zones.reduce(
+    (acc, z) => acc + Math.round(z.population * z.flooded_share),
+    0
+  );
+  const blockedRoads = (roads?.features || []).filter(
+    (r) => r.properties.status !== "open"
   ).length;
-  const blockedRoads = (roads?.features || []).filter((r) => r.properties.status !== "open").length;
-  const isolatedZones = Object.values(analysis?.zone_spatial || {}).filter((z) => z.accessibility < 0.5).length;
 
   useEffect(() => {
-    if (!mapRef.current) return;
+    if (!mapRef.current) return undefined;
     if (mapInstance.current) {
       mapInstance.current.remove();
     }
@@ -32,13 +35,13 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
         const z = zones.find((item) => item.id === rz.zone_id);
         if (!z) return;
         const [minLon, minLat, maxLon, maxLat] = z.bbox;
-        const color = rz.rank <= 2 ? "#b91c1c" : rz.rank <= 4 ? "#b45309" : "#15803d";
+        const color = rz.rank <= 2 ? "#a61b1b" : rz.rank <= 4 ? "#9a5b00" : "#1b5e36";
         L.rectangle(
           [
             [minLat, minLon],
             [maxLat, maxLon],
           ],
-          { color, weight: 2, fillOpacity: 0.15 }
+          { color, weight: 2, fillOpacity: 0.14 }
         )
           .bindPopup(`<strong>#${rz.rank} ${z.name}</strong><br/>Score: ${rz.priority_score}`)
           .addTo(map);
@@ -49,7 +52,7 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
       roads.features.forEach((feat) => {
         const coords = feat.geometry.coordinates.map(([lon, lat]) => [lat, lon]);
         const st = feat.properties.status;
-        const color = st === "open" ? "#15803d" : st === "flooded" ? "#2563eb" : "#b91c1c";
+        const color = st === "open" ? "#1b5e36" : st === "flooded" ? "#1d5fa7" : "#a61b1b";
         L.polyline(coords, { color, weight: st === "open" ? 2 : 4 })
           .bindPopup(`Road ${feat.properties.id}: ${st}`)
           .addTo(map);
@@ -59,7 +62,7 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
     if (showDetections) {
       detections.forEach((d) => {
         const [lon, lat] = d.geometry.coordinates;
-        L.circleMarker([lat, lon], { radius: 5, color: "#1e3a8a", fillOpacity: 0.8 })
+        L.circleMarker([lat, lon], { radius: 4, color: "#0f4c5c", fillOpacity: 0.8 })
           .bindPopup(
             `${d.properties.id}: ${d.properties.object_class} (${d.properties.damage_level})`
           )
@@ -68,7 +71,7 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
     }
 
     (facilities || []).forEach((f) => {
-      L.circleMarker([f.lat, f.lon], { radius: 7, color: "#7c3aed", fillOpacity: 0.9 })
+      L.circleMarker([f.lat, f.lon], { radius: 6, color: "#9a5b00", fillOpacity: 0.9 })
         .bindPopup(`${f.name} (${f.facility_type})`)
         .addTo(map);
     });
@@ -82,73 +85,115 @@ export default function OverviewPage({ scenarioData, roads, facilities, analysis
 
   return (
     <section aria-labelledby="overview-heading">
-      <h2 id="overview-heading">Overview</h2>
+      <div className="page-header">
+        <h2 id="overview-heading">Operations Overview</h2>
+        <p>Live situational brief across zones, road passability, and critical facilities</p>
+      </div>
+
+      {topZone && (
+        <div className="callout-priority" role="region" aria-label="Current priority">
+          <div>
+            <span className="section-label">Current priority</span>
+            <div>
+              <strong>
+                #{topZone.rank} {topZone.zone_name}
+              </strong>{" "}
+              — Priority score <span className="mono">{topZone.priority_score}</span> ({topZone.why})
+            </div>
+          </div>
+          <span className="badge badge-danger">Immediate dispatch</span>
+        </div>
+      )}
+
       <div className="kpi-grid">
-        <div className="card">
-          <div>Total detections</div>
-          <p className="kpi-value">{detections.length}</p>
+        <div className="kpi-card">
+          <div className="kpi-label">Zones</div>
+          <p className="kpi-value">{zones.length}</p>
         </div>
-        <div className="card">
-          <div>Major / destroyed buildings</div>
-          <p className="kpi-value">{damagedBuildings}</p>
+        <div className="kpi-card">
+          <div className="kpi-label">Exposed population</div>
+          <p className="kpi-value">{exposedPop.toLocaleString()}</p>
         </div>
-        <div className="card">
-          <div>Flooded / blocked road segments</div>
+        <div className="kpi-card">
+          <div className="kpi-label">Critical facilities</div>
+          <p className="kpi-value">{facilities.length}</p>
+        </div>
+        <div className="kpi-card">
+          <div className="kpi-label">Blocked / flooded roads</div>
           <p className="kpi-value">{blockedRoads}</p>
         </div>
+        <div className="kpi-card">
+          <div className="kpi-label">Top priority zone</div>
+          <p className="kpi-value" style={{ fontSize: "1.05rem" }}>
+            {topZone ? topZone.zone_name : "—"}
+          </p>
+        </div>
+      </div>
+
+      <div className="split-2">
         <div className="card">
-          <div>Isolated zones (&lt;50% access)</div>
-          <p className="kpi-value">{isolatedZones}</p>
+          <h3>Operational Map</h3>
+          <div className="controls-row" role="group" aria-label="Map layer toggles">
+            <label className="check-label">
+              <input
+                type="checkbox"
+                checked={showZones}
+                onChange={(e) => setShowZones(e.target.checked)}
+              />
+              Priority zones
+            </label>
+            <label className="check-label">
+              <input
+                type="checkbox"
+                checked={showRoads}
+                onChange={(e) => setShowRoads(e.target.checked)}
+              />
+              Road network
+            </label>
+            <label className="check-label">
+              <input
+                type="checkbox"
+                checked={showDetections}
+                onChange={(e) => setShowDetections(e.target.checked)}
+              />
+              Detections ({detections.length})
+            </label>
+          </div>
+          <div ref={mapRef} className="map-box" aria-label="Disaster assessment map" />
         </div>
-      </div>
 
-      <div className="card">
-        <div className="controls-row" role="group" aria-label="Map layer toggles">
-          <label>
-            <input type="checkbox" checked={showZones} onChange={(e) => setShowZones(e.target.checked)} />
-            Priority zones
-          </label>
-          <label>
-            <input type="checkbox" checked={showRoads} onChange={(e) => setShowRoads(e.target.checked)} />
-            Road network
-          </label>
-          <label>
-            <input type="checkbox" checked={showDetections} onChange={(e) => setShowDetections(e.target.checked)} />
-            Detections
-          </label>
-        </div>
-        <div ref={mapRef} className="map-box" aria-label="Disaster assessment map" />
-      </div>
-
-      <div className="card">
-        <h3>Zone Summary (Table Alternative)</h3>
-        <table>
-          <thead>
-            <tr>
-              <th>Rank</th>
-              <th>Zone</th>
-              <th>Priority Score</th>
-              <th>Population</th>
-              <th>Flooded Share</th>
-              <th>Why</th>
-            </tr>
-          </thead>
-          <tbody>
-            {ranked.map((rz) => {
-              const z = zones.find((item) => item.id === rz.zone_id);
-              return (
-                <tr key={rz.zone_id}>
-                  <td>#{rz.rank}</td>
-                  <td>{rz.zone_name}</td>
-                  <td>{rz.priority_score}</td>
-                  <td>{z?.population ?? "-"}</td>
-                  <td>{z ? `${Math.round(z.flooded_share * 100)}%` : "-"}</td>
-                  <td>{rz.why}</td>
+        <div className="card">
+          <h3>Ranked Zones</h3>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Zone</th>
+                  <th className="num">Score</th>
+                  <th className="num">Pop.</th>
+                  <th className="num">Flood</th>
                 </tr>
-              );
-            })}
-          </tbody>
-        </table>
+              </thead>
+              <tbody>
+                {ranked.map((rz) => {
+                  const z = zones.find((item) => item.id === rz.zone_id);
+                  return (
+                    <tr key={rz.zone_id}>
+                      <td className="mono">#{rz.rank}</td>
+                      <td>{rz.zone_name}</td>
+                      <td className="num mono">{rz.priority_score}</td>
+                      <td className="num">{z?.population?.toLocaleString() ?? "—"}</td>
+                      <td className="num">
+                        {z ? `${Math.round(z.flooded_share * 100)}%` : "—"}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </section>
   );

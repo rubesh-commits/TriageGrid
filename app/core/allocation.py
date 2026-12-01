@@ -19,14 +19,24 @@ UNIT_TO_VEHICLE: dict[str, VehicleType] = {
 def derive_zone_needs(zone_stat: dict) -> list[tuple[str, str]]:
     """Derive (unit_type, reason) pairs for a zone based on its damage and access."""
     needs: list[tuple[str, str]] = []
-    if zone_stat.get("flooded_share", 0.0) >= 0.3 and zone_stat.get("isolation", 0.0) >= 0.25:
+    if (
+        zone_stat.get("flooded_share", 0.0) >= 0.3
+        and zone_stat.get("isolation", 0.0) >= 0.25
+    ):
         needs.append(("rescue_boat", "High flood extent with partial road isolation"))
     if zone_stat.get("severe_buildings", 0) >= 2:
         needs.append(("sar_team", "Multiple major/destroyed buildings detected"))
-    if zone_stat.get("has_hospital", False) and zone_stat.get("accessibility", 0.0) > 0.0:
-        needs.append(("ambulance", "Hospital in zone requires patient-transfer capacity"))
+    if (
+        zone_stat.get("has_hospital", False)
+        and zone_stat.get("accessibility", 0.0) > 0.0
+    ):
+        needs.append(
+            ("ambulance", "Hospital in zone requires patient-transfer capacity")
+        )
     if zone_stat.get("population", 0) >= 1000 and zone_stat.get("damage", 0.0) >= 0.2:
-        needs.append(("relief_truck", "Large exposed population requires relief supplies"))
+        needs.append(
+            ("relief_truck", "Large exposed population requires relief supplies")
+        )
         needs.append(("medical_team", "Exposed population with building damage"))
     return needs
 
@@ -39,9 +49,7 @@ def allocate_resources(
 ) -> dict:
     """Allocate available units from nearest reachable bases in priority order."""
     # Deep copy available unit counts so we never mutate input
-    remaining: dict[str, dict[str, int]] = {
-        b.id: dict(b.units) for b in bases
-    }
+    remaining: dict[str, dict[str, int]] = {b.id: dict(b.units) for b in bases}
     base_by_id: dict[str, ResourceBase] = {b.id: b for b in bases}
 
     assignments: list[dict] = []

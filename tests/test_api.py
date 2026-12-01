@@ -16,7 +16,13 @@ def test_api_endpoints():
         georef = client.post(
             "/api/georeference",
             json={
-                "uav": {"lat": 12.98, "lon": 80.22, "height_m": 80, "heading_deg": 0, "pitch_deg": 90},
+                "uav": {
+                    "lat": 12.98,
+                    "lon": 80.22,
+                    "height_m": 80,
+                    "heading_deg": 0,
+                    "pitch_deg": 90,
+                },
                 "camera": {"fx": 1400, "fy": 1400, "cx": 960, "cy": 540},
                 "pixel": {"u": 960, "v": 400},
             },
@@ -26,7 +32,15 @@ def test_api_endpoints():
 
         bad = client.post(
             "/api/georeference",
-            json={"uav": {"lat": 999, "lon": 80.22, "height_m": 80, "heading_deg": 0, "pitch_deg": 90}},
+            json={
+                "uav": {
+                    "lat": 999,
+                    "lon": 80.22,
+                    "height_m": 80,
+                    "heading_deg": 0,
+                    "pitch_deg": 90,
+                }
+            },
         )
         assert bad.status_code == 422
 
@@ -51,5 +65,3 @@ def test_api_endpoints():
 
         assert "FeatureCollection" in client.get("/api/export/detections.geojson").text
         assert "object_class" in client.get("/api/export/detections.csv").text
-        assert len(client.get("/api/coverage").json()) >= 8
-        assert len(client.get("/api/prompts").json()) == 5

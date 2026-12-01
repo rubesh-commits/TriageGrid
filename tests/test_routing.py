@@ -9,18 +9,42 @@ def _sample_roads() -> dict:
         "features": [
             {
                 "type": "Feature",
-                "geometry": {"type": "LineString", "coordinates": [[80.20, 12.98], [80.21, 12.98]]},
-                "properties": {"id": "r1", "length_m": 1000.0, "speed_kmh": 30.0, "status": "open"},
+                "geometry": {
+                    "type": "LineString",
+                    "coordinates": [[80.20, 12.98], [80.21, 12.98]],
+                },
+                "properties": {
+                    "id": "r1",
+                    "length_m": 1000.0,
+                    "speed_kmh": 30.0,
+                    "status": "open",
+                },
             },
             {
                 "type": "Feature",
-                "geometry": {"type": "LineString", "coordinates": [[80.21, 12.98], [80.22, 12.98]]},
-                "properties": {"id": "r2", "length_m": 1000.0, "speed_kmh": 15.0, "status": "flooded"},
+                "geometry": {
+                    "type": "LineString",
+                    "coordinates": [[80.21, 12.98], [80.22, 12.98]],
+                },
+                "properties": {
+                    "id": "r2",
+                    "length_m": 1000.0,
+                    "speed_kmh": 15.0,
+                    "status": "flooded",
+                },
             },
             {
                 "type": "Feature",
-                "geometry": {"type": "LineString", "coordinates": [[80.22, 12.98], [80.23, 12.98]]},
-                "properties": {"id": "r3", "length_m": 1000.0, "speed_kmh": 10.0, "status": "blocked"},
+                "geometry": {
+                    "type": "LineString",
+                    "coordinates": [[80.22, 12.98], [80.23, 12.98]],
+                },
+                "properties": {
+                    "id": "r3",
+                    "length_m": 1000.0,
+                    "speed_kmh": 10.0,
+                    "status": "blocked",
+                },
             },
         ],
     }
@@ -42,5 +66,7 @@ def test_rescue_boat_uses_flooded_not_blocked():
     assert res_boat.reachable is True
     assert res_boat.distance_m == 2000.0
 
-    res_blocked = shortest_route(g, 12.98, 80.20, 12.98, 80.23, vehicle_type="rescue_boat")
+    res_blocked = shortest_route(
+        g, 12.98, 80.20, 12.98, 80.23, vehicle_type="rescue_boat"
+    )
     assert res_blocked.reachable is False

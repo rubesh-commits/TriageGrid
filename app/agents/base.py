@@ -1,13 +1,16 @@
-"""Base types and protocol for ResQNet agents."""
+"""Base types and protocol for TriageGrid agents."""
 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, Protocol
+from typing import TYPE_CHECKING, Any, Protocol
 
 from pydantic import BaseModel
 
 from app.core.loaders import AppData
+
+if TYPE_CHECKING:
+    from app.core.detector import Detector
 
 
 class AgentResult(BaseModel):
@@ -27,6 +30,7 @@ class AnalysisContext:
 
     data: AppData
     weights: dict[str, float]
+    detector: Detector | None = None
     georeferenced_detections: list[dict[str, Any]] = field(default_factory=list)
     zone_damage: dict[str, dict[str, Any]] = field(default_factory=dict)
     zone_spatial: dict[str, dict[str, Any]] = field(default_factory=dict)

@@ -1,1 +1,1 @@
-"""ResQNet application package."""
+"""TriageGrid application package."""

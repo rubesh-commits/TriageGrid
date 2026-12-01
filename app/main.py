@@ -33,7 +33,7 @@ def create_app(rate_limit_per_minute: int | None = None) -> FastAPI:
         yield
 
     app = FastAPI(
-        title="ResQNet",
+        title="TriageGrid",
         version="1.0.0",
         docs_url=None,
         redoc_url=None,
@@ -55,8 +55,12 @@ def create_app(rate_limit_per_minute: int | None = None) -> FastAPI:
         )
 
     @app.exception_handler(Exception)
-    async def generic_exception_handler(request: Request, exc: Exception) -> JSONResponse:
-        return JSONResponse(status_code=500, content={"detail": "Internal server error."})
+    async def generic_exception_handler(
+        request: Request, exc: Exception
+    ) -> JSONResponse:
+        return JSONResponse(
+            status_code=500, content={"detail": "Internal server error."}
+        )
 
     app.include_router(router)
 
@@ -67,6 +71,7 @@ def create_app(rate_limit_per_minute: int | None = None) -> FastAPI:
 
     index_file = web_dist / "index.html"
     if index_file.is_file():
+
         @app.get("/{full_path:path}", include_in_schema=False)
         async def serve_spa(full_path: str):
             # Prevent path traversal; serve index.html for client-side routes

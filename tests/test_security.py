@@ -17,10 +17,10 @@ def test_security_headers_present():
 
 def test_rate_limiter_returns_429():
     with TestClient(create_app(rate_limit_per_minute=3)) as client:
-        assert client.get("/api/coverage").status_code == 200
-        assert client.get("/api/coverage").status_code == 200
-        assert client.get("/api/coverage").status_code == 200
-        limited = client.get("/api/coverage")
+        assert client.get("/api/scenario").status_code == 200
+        assert client.get("/api/scenario").status_code == 200
+        assert client.get("/api/scenario").status_code == 200
+        limited = client.get("/api/scenario")
         assert limited.status_code == 429
         assert limited.headers.get("Retry-After") == "60"
 

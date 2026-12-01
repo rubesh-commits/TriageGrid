@@ -16,4 +16,4 @@ def test_load_all_data_valid():
 
 def test_load_missing_dir_fails():
     with pytest.raises(FileNotFoundError):
-        load_all_data(Path("/nonexistent/path/for/resqnet"))
+        load_all_data(Path("/nonexistent/path/for/triagegrid"))

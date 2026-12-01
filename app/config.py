@@ -8,13 +8,16 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     """Runtime settings loaded from environment variables."""
 
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+    model_config = SettingsConfigDict(
+        env_file=".env", env_file_encoding="utf-8", extra="ignore"
+    )
 
     port: int = 8080
     allowed_origins: str = ""
     rate_limit_per_minute: int = 60
     enable_llm_narration: bool = False
     llm_api_key: str = ""
+    google_maps_api_key: str = ""
 
     data_dir: Path = Path(__file__).resolve().parent / "data"
     web_dist_dir: Path = Path(__file__).resolve().parent.parent / "web" / "dist"
@@ -27,6 +30,9 @@ class Settings(BaseSettings):
 
     # Georeferencing evaluation noise parameters (1-sigma)
     georef_noise_horiz_m: float = 2.5
+    georef_noise_navic_m: float = 2.0
+    georef_noise_gps_m: float = 2.5
+    georef_noise_multi_m: float = 1.5
     georef_noise_height_m: float = 1.5
     georef_noise_heading_deg: float = 1.0
     georef_noise_pitch_deg: float = 0.5

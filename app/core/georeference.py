@@ -40,7 +40,9 @@ def pixel_to_ground(
     d_d = a * right[2] + b * down[2] + forward[2]
 
     if d_d <= 0.0:
-        raise ValueError("Ray points at or above the horizon and does not intersect the ground.")
+        raise ValueError(
+            "Ray points at or above the horizon and does not intersect the ground."
+        )
 
     t = uav.height_m / d_d
     delta_n = t * d_n
@@ -144,6 +146,9 @@ def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
 
     sin_dphi = math.sin(dphi / 2.0)
     sin_dlambda = math.sin(dlambda / 2.0)
-    a = sin_dphi * sin_dphi + math.cos(phi1) * math.cos(phi2) * sin_dlambda * sin_dlambda
+    a = (
+        sin_dphi * sin_dphi
+        + math.cos(phi1) * math.cos(phi2) * sin_dlambda * sin_dlambda
+    )
     c = 2.0 * math.atan2(math.sqrt(a), math.sqrt(1.0 - a))
     return EARTH_RADIUS_M * c

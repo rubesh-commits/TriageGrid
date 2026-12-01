@@ -130,7 +130,12 @@ class ScoringWeightsInput(BaseModel):
     @classmethod
     def check_sum(cls, v: float, info) -> float:
         data = info.data
-        total = data.get("damage", 0.0) + data.get("population_exposure", 0.0) + data.get("vulnerability", 0.0) + v
+        total = (
+            data.get("damage", 0.0)
+            + data.get("population_exposure", 0.0)
+            + data.get("vulnerability", 0.0)
+            + v
+        )
         if abs(total - 1.0) > 1e-6:
             raise ValueError("Scoring weights must sum to 1.0")
         return v
@@ -150,7 +155,9 @@ class ZoneInfo(BaseModel):
     population: int = Field(..., ge=0)
     center_lat: float = Field(..., ge=-90.0, le=90.0)
     center_lon: float = Field(..., ge=-180.0, le=180.0)
-    bbox: list[float] = Field(..., min_length=4, max_length=4)  # [min_lon, min_lat, max_lon, max_lat]
+    bbox: list[float] = Field(
+        ..., min_length=4, max_length=4
+    )  # [min_lon, min_lat, max_lon, max_lat]
     flooded_share: float = Field(..., ge=0.0, le=1.0)
 
 
@@ -214,6 +221,14 @@ class FlightFrameMeta(BaseModel):
     camera: CameraIntrinsics
     image_width: int = Field(..., gt=0)
     image_height: int = Field(..., gt=0)
+    constellation: Literal["NAVIC", "GPS", "MULTI"] = "NAVIC"
+    source: Literal["simulated", "nmea"] = "simulated"
+
+
+class GnssParseRequest(BaseModel):
+    """Request body for POST /api/gnss/parse."""
+
+    sentence: str = Field(..., min_length=10, max_length=256)
 
 
 class Facility(BaseModel):

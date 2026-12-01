@@ -16,6 +16,8 @@ CSP_HEADER = (
     "script-src 'self'; "
     "style-src 'self'; "
     "img-src 'self' data: https://*.tile.openstreetmap.org; "
+    "media-src 'self'; "
+    "connect-src 'self'; "
     "frame-ancestors 'none'; "
     "object-src 'none'; "
     "base-uri 'none'"
@@ -30,8 +32,12 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
         response.headers["Content-Security-Policy"] = CSP_HEADER
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "no-referrer"
-        response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
-        response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
+        response.headers["Permissions-Policy"] = (
+            "camera=(), microphone=(), geolocation=()"
+        )
+        response.headers["Strict-Transport-Security"] = (
+            "max-age=31536000; includeSubDomains"
+        )
         response.headers["Cross-Origin-Opener-Policy"] = "same-origin"
         response.headers["Cross-Origin-Resource-Policy"] = "same-origin"
         return response
@@ -50,7 +56,9 @@ class BodySizeLimitMiddleware(BaseHTTPMiddleware):
                         content={"detail": "Request body too large."},
                     )
             except ValueError:
-                return JSONResponse(status_code=400, content={"detail": "Invalid Content-Length."})
+                return JSONResponse(
+                    status_code=400, content={"detail": "Invalid Content-Length."}
+                )
         return await call_next(request)
 
 
@@ -59,14 +67,22 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
 
     def __init__(self, app, max_per_minute: int | None = None) -> None:
         super().__init__(app)
-        self.max_per_minute = max_per_minute if max_per_minute is not None else settings.rate_limit_per_minute
+        self.max_per_minute = (
+            max_per_minute
+            if max_per_minute is not None
+            else settings.rate_limit_per_minute
+        )
         self._hits: dict[str, deque[float]] = defaultdict(deque)
 
     async def dispatch(self, request: Request, call_next) -> Response:
         if request.url.path == "/healthz":
             return await call_next(request)
 
-        client_ip = request.client.host if request.client else "unknown"
+        xff = request.headers.get("x-forwarded-for")
+        if xff:
+            client_ip = xff.split(",")[0].strip() or "unknown"
+        else:
+            client_ip = request.client.host if request.client else "unknown"
         now = time.monotonic()
         window_start = now - 60.0
         q = self._hits[client_ip]

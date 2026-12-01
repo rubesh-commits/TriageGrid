@@ -23,7 +23,19 @@ def run_benchmark(num_frames: int = 1000, dets_per_frame: int = 25) -> None:
     pitch = rng.uniform(65.0, 90.0, size=n)
 
     # Warmup
-    georeference_batch(u[:100], v[:100], lat[:100], lon[:100], h[:100], heading[:100], pitch[:100], 1400.0, 1400.0, 960.0, 540.0)
+    georeference_batch(
+        u[:100],
+        v[:100],
+        lat[:100],
+        lon[:100],
+        h[:100],
+        heading[:100],
+        pitch[:100],
+        1400.0,
+        1400.0,
+        960.0,
+        540.0,
+    )
 
     t0 = time.perf_counter()
     georeference_batch(u, v, lat, lon, h, heading, pitch, 1400.0, 1400.0, 960.0, 540.0)

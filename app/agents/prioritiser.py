@@ -19,24 +19,32 @@ class PrioritiserAgent:
         for z in context.data.scenario.zones:
             dmg = context.zone_damage.get(z.id, {})
             spt = context.zone_spatial.get(z.id, {})
+            observed_flood = max(
+                z.flooded_share, float(dmg.get("live_flood_coverage", 0.0))
+            )
             zone_inputs.append(
                 {
                     "zone_id": z.id,
                     "zone_name": z.name,
                     "damage": dmg.get("mean_damage", 0.0),
-                    "raw_pop_exposure": z.population * z.flooded_share,
+                    "raw_pop_exposure": z.population * observed_flood,
                     "raw_vulnerability": float(spt.get("facility_count", 0)),
                     "accessibility": spt.get("accessibility", 1.0),
                     "evidence_ids": dmg.get("evidence_ids", []),
+                    "observed_flood_share": round(observed_flood, 4),
                 }
             )
 
         ranked = score_zones(zone_inputs, weights=context.weights)
+        inputs_by_id = {z["zone_id"]: z for z in zone_inputs}
         for item in ranked:
             f = item["factors"]
+            observed_flood = inputs_by_id[item["zone_id"]]["observed_flood_share"]
+            item["observed_flood_share"] = observed_flood
             item["why"] = (
                 f"Damage={f['damage']:.2f}, PopExposure={f['population_exposure']:.2f}, "
-                f"Vulnerability={f['vulnerability']:.2f}, Isolation={f['isolation']:.2f}"
+                f"Vulnerability={f['vulnerability']:.2f}, Isolation={f['isolation']:.2f}, "
+                f"ObservedFlood={observed_flood:.2f}"
             )
 
         context.ranked_zones = ranked
