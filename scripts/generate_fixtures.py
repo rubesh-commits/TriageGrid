@@ -4,12 +4,11 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 from pathlib import Path
 
 import numpy as np
 
-from app.core.georeference import EARTH_RADIUS_M, pixel_to_ground
+from app.core.georeference import pixel_to_ground
 from app.schemas import CameraIntrinsics, UAVPose
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "app" / "data"

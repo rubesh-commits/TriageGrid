@@ -3,10 +3,16 @@
 from __future__ import annotations
 
 import math
+
 import numpy as np
 
 from app.config import settings
-from app.core.georeference import EARTH_RADIUS_M, ground_to_pixel, haversine_m, pixel_to_ground
+from app.core.georeference import (
+    EARTH_RADIUS_M,
+    ground_to_pixel,
+    haversine_m,
+    pixel_to_ground,
+)
 from app.schemas import (
     EvaluationPointResult,
     FlightFrameMeta,

@@ -17,9 +17,9 @@ from app.core.loaders import AppData
 from app.core.routing import shortest_route
 from app.schemas import (
     AnalysisRunRequest,
-    GeorefEvaluationResponse,
     GeoreferenceRequest,
     GeoreferenceResponse,
+    GeorefEvaluationResponse,
     RouteRequest,
     RouteResponse,
 )

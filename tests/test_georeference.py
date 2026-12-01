@@ -30,7 +30,7 @@ def test_nadir_north_offset():
 def test_heading_rotation_east():
     uav = UAVPose(lat=12.98, lon=80.22, height_m=80.0, heading_deg=90.0, pitch_deg=90.0)
     cam = CameraIntrinsics(fx=1400.0, fy=1400.0, cx=960.0, cy=540.0)
-    lat, lon, steps = pixel_to_ground(960.0, 400.0, uav, cam)
+    _lat, lon, steps = pixel_to_ground(960.0, 400.0, uav, cam)
     assert lon > 80.22
     assert steps.delta_east_m > 0
 

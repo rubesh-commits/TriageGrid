@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 from typing import Literal
-from pydantic import BaseModel, Field, field_validator
 
+from pydantic import BaseModel, Field, field_validator
 
 ObjectClass = Literal["person", "vehicle", "building", "flooded_area", "road_damage"]
 DamageLevel = Literal["none", "minor", "major", "destroyed", "not_applicable"]

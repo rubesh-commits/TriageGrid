@@ -14,7 +14,11 @@ from fastapi.staticfiles import StaticFiles
 from app.api.routes import router
 from app.config import settings
 from app.core.loaders import load_all_data
-from app.security import BodySizeLimitMiddleware, RateLimitMiddleware, SecurityHeadersMiddleware
+from app.security import (
+    BodySizeLimitMiddleware,
+    RateLimitMiddleware,
+    SecurityHeadersMiddleware,
+)
 
 
 def create_app(rate_limit_per_minute: int | None = None) -> FastAPI:

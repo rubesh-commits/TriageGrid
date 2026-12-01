@@ -1,6 +1,7 @@
 """Tests for app/core/loaders.py."""
 
 from pathlib import Path
+
 import pytest
 
 from app.core.loaders import load_all_data
