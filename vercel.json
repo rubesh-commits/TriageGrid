@@ -11,11 +11,8 @@
     }
   },
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": {
-        "service": "app"
-      }
-    }
+    { "source": "/api/:path*", "destination": { "type": "service", "service": "app" } },
+    { "source": "/healthz",    "destination": { "type": "service", "service": "app" } },
+    { "source": "/(.*)",       "destination": { "type": "service", "service": "web" } }
   ]
 }
